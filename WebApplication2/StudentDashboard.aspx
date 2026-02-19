@@ -101,7 +101,7 @@
             <ul class="menu">
                 <li><a href="Home.aspx"><i class="fas fa-home"></i> Home</a></li>
                 <li><a href="Admission.aspx"><i class="fas fa-user-plus"></i> Admissions</a></li>
-                <li><a href="Payment.aspx"><i class="fas fa-credit-card"></i> Payments</a></li>
+                
                 <li><a href="StudentDashboard.aspx"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
             </ul>
         </nav>
